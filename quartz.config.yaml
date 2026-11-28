@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: x-panse.wiki/quartz
+  baseUrl: lizardonpt.github.io/x-panse.wiki
   ignorePatterns:
     - private
     - templates
