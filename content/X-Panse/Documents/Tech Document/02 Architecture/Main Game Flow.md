@@ -19,6 +19,3 @@ tags: [architecture, flow]
    - **Victory:** `ScoreManager.OnScoreChanged` → `LevelManager.CheckLevelCompletion` → panel + disables behaviours + slows down `timeScale` (coroutine).
    - **Defeat:** `PlayerHealth.Die()` → `DefeatSequence` → panel + `timeScale = 0`.
    - `RestartLevel()` / `ReturnToMainMenu()` reset `timeScale = 1` and reload the scene.
-
-> [!warning] `Time.timeScale`
-> Victory and defeat slow down time using coroutines. A coroutine stops if the GameObject running it is disabled — see [[Risks and Limitations]].

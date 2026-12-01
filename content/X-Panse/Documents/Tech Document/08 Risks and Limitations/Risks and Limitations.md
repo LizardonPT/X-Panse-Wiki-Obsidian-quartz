@@ -64,7 +64,8 @@ Reported by the team. The "Probable Cause" column comes from code analysis and *
 | **Status** | Open |
 
 ## Parts Nobody Wants to Touch
-> [!todo] The team did not indicate any. If one exists (for example, a fragile or very large class), record it here with the reason. Candidates by size: `GameTools.cs` (~3500 lines), `SpaceshipController` (~380 lines, 28 values), `TargetLockSystem` (~580 lines).
+- Enemy AI
+- Tracking and locking system
 
 ## Risks to Objectives
 - Lack of automated tests → regressions.

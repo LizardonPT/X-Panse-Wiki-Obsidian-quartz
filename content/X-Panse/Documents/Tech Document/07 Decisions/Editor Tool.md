@@ -1,6 +1,5 @@
 ---
-tags:
-  - Decisions
+tags: [Decisions]
 ---
 # Editor Tool (Game Tools)
 - **Context:** creating a ship/enemy/satellite/asteroid requires many components and references.

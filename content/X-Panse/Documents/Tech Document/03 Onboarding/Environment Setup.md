@@ -17,7 +17,7 @@ tags: [onboarding]
 ## Check the Windows module
 
 1. Unity Hub ▸ **Installs**.
-2. For version **6000.3.10f1**, click the gear icon ⚙ ▸ **Manage modules** (or *Add modules*).
+2. For version **6000.3.10f1**, click the gear icon  ▸ **Manage modules** (or *Add modules*).
 3. Confirm that **Windows Build Support (Mono)** is checked and installed. If not, select and install it. (If the team switches to IL2CPP, **Windows Build Support (IL2CPP)** will also be required.)
 
 ## Final verification

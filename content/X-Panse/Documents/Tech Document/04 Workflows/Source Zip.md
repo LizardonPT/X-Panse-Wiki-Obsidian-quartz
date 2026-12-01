@@ -1,6 +1,5 @@
 ---
 tags: [workflow, delivery, git]
-reviewed: 2026-11-30
 ---
 # Source Zip
 

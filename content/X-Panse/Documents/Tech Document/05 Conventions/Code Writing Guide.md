@@ -1,6 +1,5 @@
 ---
 tags: [conventions, code]
-reviewed: 2026-11-30
 ---
 # Code Writing Guide
 
@@ -32,7 +31,7 @@ public float SpeedMultiplier => _speedMultiplier;
 > The `_camelCase` convention was decided on 29/11/2026; some code still uses `camelCase` ([[Pending Migrations]], I1).
 
 ## 2. Enums
-**Rule (already followed by the code):** each enum in its **own file**, with the filename matching the enum name, and not nested inside another class.
+**Rule:** each enum in its **own file**, with the filename matching the enum name, and not nested inside another class.
 
 File `FlightMode.cs`:
 ```csharp
@@ -48,7 +47,7 @@ Examples in the project: `FlightMode`, `ComparisonMode`, `RadarBlipStyle`.
 - **Exception:** types that only make sense inside a class and are not used externally may be `private` and nested (e.g. the `Tab` inside the Game Tools editor window).
 
 ## 3. Structs
-**Rule (already followed):** each struct in its **own file**. Data structs passed between systems are **`readonly struct`** with `{ get; }` properties and a constructor, and are passed using **`in`** to avoid copying.
+**Rule:** each struct in its **own file**. Data structs passed between systems are **`readonly struct`** with `{ get; }` properties and a constructor, and are passed using **`in`** to avoid copying.
 
 Pattern (simplified example from `StateContext.cs`):
 ```csharp
@@ -82,19 +81,18 @@ Examples in the project: `StateContext`, `SteeringContext`, `Neighbourhood`, `Ta
 - Explain *what it does* and, if relevant, what it returns (`<returns>`) and any usage conditions. Use `<param name="...">` only when parameters are not self-explanatory.
 
 ```csharp
-/// <summary>Activates boost for <paramref name="duration"/> seconds.</summary>
+/// <summary>Ativa boost por <paramref name="duration"/> segundos.</summary>
 /// <param name="speedMultiplier">Speed multiplier (minimum 1).</param>
 public void Activate(float speedMultiplier, float duration) { ... }
 
-/// <summary>Fired when boost starts.</summary>
+/// <summary>Ativado quando o boost começa.</summary>
 public event Action OnStarted;
 ```
-*(Examples illustrate the rule; the current code still does not have them: there are only 2 `///` lines in the project, in `CameraFollow`.)*
 
 ### `//` comments
 They remain in **Portuguese** and explain *why*, not what:
 ```csharp
-// IAimLockable may be a destroyed Object (fake null): interface == null does not detect it.
+// IAimLockable poderá ser um objecto destuido (fake null): interface == null não detecta isso.
 private static bool IsAlive(IAimLockable lockable) => ...
 ```
 

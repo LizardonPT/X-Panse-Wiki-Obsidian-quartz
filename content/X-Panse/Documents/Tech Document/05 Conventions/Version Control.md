@@ -58,8 +58,3 @@ Each new clone with `git lfs pull` uses about 36 MB of bandwidth, so **about 270
 - **Duplicate files:** `UI/FuelAndAmmo/FuelAndAmmo_Fill2.png` and `UI/OverheatingUI/combustivelmeter.png` have the **same content** (same hash `ac27ab0c1c`); LFS stores it once, but there are two assets in the project.
 - **No source files for models:** only `.fbx` files are present; there are no `.blend` files in the repository. If they only exist on the artists' computers, they could be lost if a computer breaks.
 - **Template clutter:** `TutorialInfo/Icons/URP.png` and the TextMesh Pro `EmojiOne.png` are not part of the game.
-
-> [!warning] `unityyamlmerge` needs to be configured on each computer
-> `.gitattributes` only **specifies** that `unityyamlmerge` should be used; the tool must be configured in each machine's `git config` (pointing to the `UnityYAMLMerge.exe` in that Unity installation). Without this, git uses its normal text merge and scenes/prefabs conflict more often. With everyone committing directly to `main`, this increases the risk (see [[Risks and Limitations]]).
-
-> [!todo] Confirm the Jira project key, whether `unityyamlmerge` is configured on the team's computers, and whether branches will be adopted.

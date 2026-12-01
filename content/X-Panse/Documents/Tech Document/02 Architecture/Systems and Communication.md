@@ -64,6 +64,3 @@ flowchart LR
 | Score → Level | `OnScoreChanged` event |
 | Resources → Planet | `Reserve` / `Receive` / `Accept` |
 | Editor → runtime | `[SerializeField]` fields written by name through `SerializedObject` |
-
-> [!warning] Name-based coupling
-> The editor tool writes private fields **by string**. Renaming a `[SerializeField]` without updating the tool silently breaks it. See [[Risks and Limitations]].

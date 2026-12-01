@@ -1,6 +1,5 @@
 ---
-tags:
-  - Decisions
+tags: [Decisions]
 ---
 # AI: FSM + Steering Behaviors
 - **Context:** enemies need readable and varied behaviors (chase, flee, orbit, flock).

@@ -1,0 +1,2 @@
+
+Alliance of Intergalactic Defense is an organization dedicated to the defense of civilizations and ecosystems in the galaxy. It attends distress calls, maintains security in the galaxy and assists civilizations on planets in need.

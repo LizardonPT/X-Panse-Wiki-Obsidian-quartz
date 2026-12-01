@@ -60,5 +60,3 @@ If it does: Key All Bones ✓, NLA Strips disabled, All Actions ✓, Force Start
 
 > [!tip] Quick pre-export checklist
 > Only the correct objects selected · scale 1.0 and *Apply Unit* ✓ · front -Y while modelling · *Animation* disabled if there is no animation · Add Leaf Bones disabled.
-
-> [!todo] Confirm in Unity that a ship exported with these settings faces +Z (team target) and that `invertForward` can be disabled. Consider disabling *Camera* and *Lamp* under Object Types to avoid importing unnecessary objects.

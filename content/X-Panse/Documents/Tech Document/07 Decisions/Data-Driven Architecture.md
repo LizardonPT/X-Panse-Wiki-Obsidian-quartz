@@ -1,6 +1,5 @@
 ---
-tags:
-  - Decisions
+tags: [Decisions]
 ---
 # Data-Driven Architecture (ScriptableObjects)
 - **Context:** multiple types of weapons, AI states, ships, and levels; designers need to iterate without code changes.

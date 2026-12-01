@@ -29,5 +29,5 @@ flowchart LR
   Planet --> Score[ScoreManager] --> Level[LevelManager]
   Level --> UI[Victory / Menu]
 ```
-
+Although the order of events inside a mission is not locked to the one represented here.
 See [[Systems and Communication]] and [[Main Game Flow]] for details.

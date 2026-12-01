@@ -1,6 +1,5 @@
 ---
 tags: [architecture, packages]
-reviewed: 2026-11-30
 ---
 # Packages and Plugins
 
@@ -19,7 +18,7 @@ Unity **6000.3.10f1**. **We do not use external packages** (third-party plugins 
 
 ## Template-default packages not used by the code
 
-The code was searched: there are no references to `NavMesh`, `Timeline`/`PlayableDirector` or `VisualScripting`.
+There are no references to `NavMesh`, `Timeline`/`PlayableDirector` or `VisualScripting`.
 
 | Package | Version | Note |
 |---|---|---|
@@ -31,8 +30,6 @@ The code was searched: there are no references to `NavMesh`, `Timeline`/`Playabl
 | `com.unity.ide.rider` / `ide.visualstudio` | 3.0.39 / 2.0.26 | IDE integration; the team uses Visual Studio and VS Code |
 | `com.unity.test-framework` | 1.6.0 | Available for automated tests, but no tests exist yet (see [[Testing and Validation]]) |
 | `com.unity.2d.sprite` and modules (`vr`, `xr`, `terrain`, `cloth`, `wind`, `vehicles`, `tilemap`, `unityanalytics`, `physics2d`, etc.) | 1.0.0 | Included by default; not used |
-
-> [!todo] Decide whether to remove unused packages (less import time, smaller error surface). Removal is still a pending change: it only becomes a rule once decided.
 
 ## Relevant indirect dependencies (from `packages-lock.json`)
 

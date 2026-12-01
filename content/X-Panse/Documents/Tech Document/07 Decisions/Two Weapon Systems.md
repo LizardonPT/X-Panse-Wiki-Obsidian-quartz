@@ -1,6 +1,5 @@
 ---
-tags:
-  - Decisions
+tags: [Decisions]
 ---
 # Two Weapon Systems (under review)
 - **Context:** the player uses `WeaponManager`/`WeaponData`; enemies use `GunController`/`GunData`. `WeaponController` also exists. There is overlapping logic (firing, projectiles, ammunition, aiming).

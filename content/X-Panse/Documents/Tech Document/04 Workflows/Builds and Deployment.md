@@ -1,6 +1,5 @@
 ---
 tags: [workflow, build, delivery]
-reviewed: 2026-11-30
 ---
 # Builds and Deployment
 
@@ -29,8 +28,7 @@ reviewed: 2026-11-30
    1. `MainMenu` (index 0)
    2. The level scene (index 1)
 7. **Player Settings** (button in Build Profiles):
-   - *Company Name* and *Product Name*: **X-Panse** (working title).
-   - *Version*: delivery version (e.g. `1.0.0`).
+   - *Product Name*: **X-Panse** (working title).
    - Confirm *Fullscreen Mode* and default resolution.
    - **Input:** under *Other Settings ▸ Configuration ▸ Active Input Handling*, it must be **Input System Package (New)** (never *Both* or *Input Manager (Old)*). See [[Code and Naming Conventions]].
 8. **Build:** click `Build` (not *Build And Run* the first time) and choose a **new, empty folder**, e.g. `Builds/X-Panse_v1.0.0/` (the `Builds/` folder is outside Git).
