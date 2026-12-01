@@ -3,5 +3,5 @@ The [[Player]] will be able to exchange resources and money for upgrades in the 
 
 There are two different types of upgrades:
 
-- [[Permanent upgrades]]
-- [[Selected upgrades]] 
+- [[Permanent upgrades list]]
+- [[Selected upgrades list]] 
